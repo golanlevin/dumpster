@@ -79,3 +79,14 @@ textanalysis/.DS_Store
 textanalysis/.DS_Store
 .DS_Store
 .DS_Store
+<<<<<<< Updated upstream
+=======
+
+# Throwaway preview renders from layout experiments
+textanalysis/output/previews/
+textanalysis/output/pixel_baseline.tsv
+textanalysis/output/scratch/
+textanalysis/.DS_Store
+>>>>>>> Stashed changes
+.DS_Store
+textanalysis/.DS_Store
